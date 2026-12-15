@@ -1,10 +1,444 @@
 {
-  "updated_at": "2026-12-04T01:10:41.716894+00:00",
+  "updated_at": "2026-12-12T13:13:17.972719+00:00",
   "site": {
     "title": "SoundWeavers 音樂科技新聞",
     "subtitle": "音樂科技、新產品與音訊技術深度速報"
   },
   "items": [
+    {
+      "id": "4d81b72a22a9",
+      "title": "LUME is a FREE visualizer for whatever your computer is playing",
+      "url": "https://bedroomproducersblog.com/2026/12/11/imaginando-lume/",
+      "source": "Bedroom Producers Blog",
+      "published_at": "2026-12-11T18:52:34+00:00",
+      "publish_at": "2026-12-23T06:30:00+08:00",
+      "title_zh": "Imaginando LUME：免費視覺化工具，電腦播什麼就畫什麼",
+      "category": "插件工具",
+      "summary": "Imaginando 推出免費視覺化軟體 LUME，可以針對 Mac 或 PC 正在播放的任何音樂即時產生視覺效果，讓人想起 Windows Media Player 時代的音樂視覺化。",
+      "highlights": [
+        "完全免費，支援 Mac 與 PC",
+        "針對電腦正在播放的任何音樂即時產生視覺畫面",
+        "喚起 Windows Media Player 年代的音樂視覺化記憶"
+      ],
+      "tech_analysis": "音樂視覺化的原理是即時分析音訊的頻譜與振幅，再把能量變化對應到顏色、形狀與動態。這類工具能用來做直播背景、現場演出投影，或單純在聽歌時增添氣氛，也提供創作者在不需要剪輯軟體的情況下快速取得視覺素材。",
+      "broadcast_script": "隔壁織音人音樂科技速報！還記得以前用播放器看音樂視覺特效的年代嗎？Imaginando 推出免費視覺化軟體 LUME，不管 Mac 或電腦正在播什麼音樂，都能即時產生視覺畫面，拿來當直播背景或現場投影都很有氣氛！想看完整技術分析，記得往下滑看看喔！",
+      "keywords": [
+        "Imaginando",
+        "LUME",
+        "音樂視覺化",
+        "免費軟體",
+        "直播背景"
+      ],
+      "analyzed_by": "Antigravity",
+      "fetched_at": "2026-12-12T13:12:07.244624+00:00",
+      "video_url": "./media/20261223_4d81b72a22a9.mp4",
+      "audio_url": null,
+      "video_duration": 25.6,
+      "tts_engine": "GPT-SoVITS-v2ProPlus"
+    },
+    {
+      "id": "4fa4ee8a746c",
+      "title": "Creating Drones: Atmospheric Sound Design",
+      "url": "https://www.gearnews.com/creating-drones-synth/",
+      "source": "Gearnews",
+      "published_at": "2026-12-11T07:00:00+00:00",
+      "publish_at": "2026-12-23T06:30:00+08:00",
+      "title_zh": "Drone 氛圍音色教學：用 UVI Drone、SOMA Cosmos 與 Oneiroi Pod 設計氛圍",
+      "category": "技術教學",
+      "summary": "Gearnews 介紹如何用持續演變的 Drone 音色為編曲增添氣氛，並介紹 UVI Drone、SOMA Cosmos 與 Befaco Oneiroi Pod 等專為沉浸式聲音設計的工具。",
+      "highlights": [
+        "Drone 是持續演變的長音，能營造傳統和弦進行無法呈現的氛圍",
+        "介紹 UVI Drone、SOMA Cosmos 與 Befaco Oneiroi Pod 三種工具",
+        "具備基本旋律與和聲概念會更有幫助，但重點是聲音探索"
+      ],
+      "tech_analysis": "Drone 的魅力在於以長時間的音色變化取代和弦進行，製作時通常會疊加數層略為失諧的振盪器或取樣，再用緩慢的濾波器與調變讓聲音逐步演變。這種做法特別適合電影配樂、環境音樂與實驗電子，也是練習聲音設計很好的切入點。",
+      "broadcast_script": "隔壁織音人音樂科技速報！想幫編曲增加氛圍卻不想只靠和弦嗎？Gearnews 這篇教學介紹用持續演變的 Drone 音色營造沉浸感，並推薦 UVI Drone、SOMA Cosmos 跟 Befaco Oneiroi Pod 三種專門的工具，一起來探索聲音吧！想看完整技術分析，記得往下滑看看喔！",
+      "keywords": [
+        "Drone",
+        "氛圍音色",
+        "聲音設計",
+        "UVI Drone",
+        "Befaco Oneiroi"
+      ],
+      "analyzed_by": "Antigravity",
+      "fetched_at": "2026-12-12T13:13:17.972719+00:00",
+      "video_url": "./media/20261223_4fa4ee8a746c.mp4",
+      "audio_url": null,
+      "video_duration": 24.6,
+      "tts_engine": "GPT-SoVITS-v2ProPlus"
+    },
+    {
+      "id": "1569981b299a",
+      "title": "Jam Pedals Zenotron Is a Multi-Effects Pedal Designed With Jamiroquai’s Matt Johnson",
+      "url": "https://www.gearnews.com/jam-pedals-zenotron-synth/",
+      "source": "Gearnews",
+      "published_at": "2026-12-11T00:15:33+00:00",
+      "publish_at": "2026-12-22T06:30:00+08:00",
+      "title_zh": "Jam Pedals Zenotron：與 Jamiroquai 鍵盤手共同設計的類比多重效果器",
+      "category": "產品發表",
+      "summary": "希臘品牌 Jam Pedals 與 Jamiroquai 鍵盤手 Matt Johnson 合作推出類比多重效果踏板 Zenotron，結合合唱、延遲與失真，除了吉他，也適合用在合成器與錄音室。",
+      "highlights": [
+        "與 Jamiroquai 鍵盤手 Matt Johnson 共同開發，歷時三年",
+        "類比架構，結合合唱、延遲與失真三種效果",
+        "不只吉他，也適合搭配合成器與錄音室使用"
+      ],
+      "tech_analysis": "把合唱、延遲與失真整合在同一個類比電路，可以讓三種效果之間相互影響，產生單一效果器難以得到的整體質感。以鍵盤手需求為出發點設計，也代表對立體聲輸出與合成器訊號電平的考量，是少見由鍵盤手主導的踏板企劃。",
+      "broadcast_script": "隔壁織音人音樂科技速報！鍵盤手也有專屬的效果踏板啦！希臘品牌 Jam Pedals 跟 Jamiroquai 的鍵盤手 Matt Johnson 合作，花了三年推出類比多重效果器 Zenotron，結合合唱、延遲跟失真，不只吉他能用，合成器跟錄音室也很適合！想看完整技術分析，記得往下滑看看喔！",
+      "keywords": [
+        "Jam Pedals",
+        "Zenotron",
+        "Matt Johnson",
+        "類比效果器",
+        "多重效果"
+      ],
+      "analyzed_by": "Antigravity",
+      "fetched_at": "2026-12-12T13:09:47.456652+00:00",
+      "video_url": "./media/20261222_1569981b299a.mp4",
+      "audio_url": null,
+      "video_duration": 25.3,
+      "tts_engine": "GPT-SoVITS-v2ProPlus"
+    },
+    {
+      "id": "2fc04354d72d",
+      "title": "An Affordable Tube Synthesizer?! Plus Moog Trivia Cards, More: Synth Journal",
+      "url": "https://www.gearnews.com/an-affordable-tube-synthesizer-synth-journal/",
+      "source": "Gearnews",
+      "published_at": "2026-12-10T17:00:00+00:00",
+      "publish_at": "2026-12-22T06:30:00+08:00",
+      "title_zh": "Eternal Engine Apparatus Mini：或許是最平價的精品真空管合成器",
+      "category": "硬體合成器",
+      "summary": "Gearnews 每週合成器整理指出，Eternal Engine 的 Apparatus Mini 可能是目前最平價的精品真空管合成器。同一期也提到 Bob Moog 基金會的 Moog 知識問答卡等消息。",
+      "highlights": [
+        "Eternal Engine Apparatus Mini 被形容為最平價的精品真空管合成器",
+        "週報同時介紹 Bob Moog 基金會的 Moog 樂器歷史問答卡",
+        "也涵蓋 KORG SQ-1 mkII 與 Analog Sweden SWEN2 等新消息"
+      ],
+      "tech_analysis": "真空管電路在合成器中常被用來增加偶次諧波與柔和的飽和感，聽感更溫暖厚實，但成本與體積通常較高。若能把這種電路做得更平價，就能讓更多人接觸到有別於純晶體管電路的音色，也讓精品等級的聲音更容易走進一般家庭錄音室。",
+      "broadcast_script": "隔壁織音人音樂科技速報！真空管合成器也能平價入手？Gearnews 的每週合成器報導指出，Eternal Engine 的 Apparatus Mini 可能是目前最平價的精品真空管合成器，同一期還有 Bob Moog 基金會的 Moog 歷史問答卡等好玩消息！想看完整技術分析，記得往下滑看看喔！",
+      "keywords": [
+        "Eternal Engine",
+        "Apparatus Mini",
+        "真空管合成器",
+        "Synth Journal",
+        "Moog"
+      ],
+      "analyzed_by": "Antigravity",
+      "fetched_at": "2026-12-12T13:10:53.076592+00:00",
+      "video_url": "./media/20261222_2fc04354d72d.mp4",
+      "audio_url": null,
+      "video_duration": 24.8,
+      "tts_engine": "GPT-SoVITS-v2ProPlus"
+    },
+    {
+      "id": "60f588c9032f",
+      "title": "Sinevibes Drift v3 Brings Lorenz Chaos Modulation To Five Audio Parameters",
+      "url": "https://www.synthtopia.com/content/2026/12/10/sinevibes-drift-v3-brings-lorenz-chaos-modulation-to-five-audio-parameters/",
+      "source": "Synthtopia",
+      "published_at": "2026-12-11T00:17:37+00:00",
+      "publish_at": "2026-12-21T06:30:00+08:00",
+      "title_zh": "Sinevibes Drift 第三版：用 Lorenz 混沌系統調變五種參數",
+      "category": "插件工具",
+      "summary": "Sinevibes 發表 Drift 第三版，採用三維 Lorenz 混沌系統，為音高、濾波器、鑲邊、音量與聲像五種參數產生持續演變的調變，提供 AU、VST3 與 AAX 格式，支援 Mac、Windows 與 Linux。",
+      "highlights": [
+        "以三維 Lorenz 混沌系統產生不重複的調變曲線",
+        "可同時作用於音高、濾波、鑲邊、音量與聲像五個參數",
+        "支援 AU、VST3、AAX，跨 Mac、Windows 與 Linux"
+      ],
+      "tech_analysis": "一般 LFO 的波形是週期性的，聽久了容易察覺重複。Lorenz 系統是經典的混沌方程式，輸出看似隨機卻有內在結構，用它來調變可以得到緩慢而自然、永不重複的變化，特別適合環境音樂、長音鋪底與需要「有機感」的合成音色。",
+      "broadcast_script": "隔壁織音人音樂科技速報！調變聽久了總覺得很規律嗎？Sinevibes 推出 Drift 第三版，用三維 Lorenz 混沌系統為音高、濾波器、鑲邊、音量跟聲像五種參數產生不重複的變化，讓長音鋪底聽起來更有機、更自然！想看完整技術分析，記得往下滑看看喔！",
+      "keywords": [
+        "Sinevibes",
+        "Drift v3",
+        "Lorenz 混沌",
+        "調變",
+        "音訊外掛"
+      ],
+      "analyzed_by": "Antigravity",
+      "fetched_at": "2026-12-12T13:07:30.384866+00:00",
+      "video_url": "./media/20261221_60f588c9032f.mp4",
+      "audio_url": null,
+      "video_duration": 25.4,
+      "tts_engine": "GPT-SoVITS-v2ProPlus"
+    },
+    {
+      "id": "68bb215cf107",
+      "title": "Free Ableton Instruments Capture The Sound Of The Rare Reverbophone",
+      "url": "https://www.synthtopia.com/content/2026/12/11/free-ableton-instruments-capture-the-sound-of-the-rare-reverbophone/",
+      "source": "Synthtopia",
+      "published_at": "2026-12-11T16:16:58+00:00",
+      "publish_at": "2026-12-21T06:30:00+08:00",
+      "title_zh": "免費 Ableton 樂器：錄下稀有 Reverbophone 的聲音",
+      "category": "插件工具",
+      "summary": "Expanding Sound 的 Mike Longo 以稀有的 Reverbophone 錄音製作了兩款免費的 Ableton Live 樂器。Reverbophone 是一種可移動的板式殘響麥克風，會在振動鋼板上裝設麥克風來捕捉空間聲響。",
+      "highlights": [
+        "兩款免費 Ableton Live 樂器，素材來自稀有的 Reverbophone",
+        "Reverbophone 是帶有振動板的可移動式板式殘響麥克風",
+        "聲音帶有獨特的金屬板空間質感，適合環境與電影感配樂"
+      ],
+      "tech_analysis": "板式殘響（Plate Reverb）靠鋼板的振動產生濃密而明亮的殘響，是錄音室經典效果。Reverbophone 把麥克風直接裝在振動板上，讓空間感在收音階段就被塑形。把這類稀有設備取樣成樂器，讓一般製作人不需要購買或維護實體設備，就能使用這種獨特的質地。",
+      "broadcast_script": "隔壁織音人音樂科技速報！有一種稀有設備叫 Reverbophone，是帶有振動板的可移動式板式殘響麥克風！Expanding Sound 的 Mike Longo 把它的聲音錄下來，做成兩款免費的 Ableton Live 樂器，帶有獨特的金屬板空間感，做環境音樂超適合！想看完整技術分析，記得往下滑看看喔！",
+      "keywords": [
+        "Reverbophone",
+        "Expanding Sound",
+        "Ableton Live",
+        "免費樂器",
+        "板式殘響"
+      ],
+      "analyzed_by": "Antigravity",
+      "fetched_at": "2026-12-12T13:08:37.581716+00:00",
+      "video_url": "./media/20261221_68bb215cf107.mp4",
+      "audio_url": null,
+      "video_duration": 24.8,
+      "tts_engine": "GPT-SoVITS-v2ProPlus"
+    },
+    {
+      "id": "2ed3674d3552",
+      "title": "SinTH2 Engine Version Brings Monster Synth Power To Compact Desktop Format",
+      "url": "https://www.synthtopia.com/content/2026/12/11/sinth2-engine-version-brings-monster-synth-power-to-compact-desktop-format/",
+      "source": "Synthtopia",
+      "published_at": "2026-12-11T13:46:00+00:00",
+      "publish_at": "2026-12-20T06:30:00+08:00",
+      "title_zh": "SinTH2 預告桌上型版本：六十複音硬體合成器的精簡機身",
+      "category": "硬體合成器",
+      "summary": "SinTH2 正在準備其六十複音硬體合成器的精簡桌上型版本，保有完整機型的功能與相容的音色預設，並提供八個可指派的演奏控制器。",
+      "highlights": [
+        "六十複音的大型合成器引擎縮小成桌上型",
+        "與完整機型相容的音色預設，原本的音色能直接沿用",
+        "八個可指派的演奏控制器，現場調整更方便"
+      ],
+      "tech_analysis": "複音數決定一台合成器能同時發出多少個音，六十複音對於厚重的和弦與長尾音色相當寬裕。把大型機種的引擎搬進精簡機身，等於用較小的空間與預算取得同樣的聲音能力，適合桌面空間有限的製作人，也方便帶出門演出。",
+      "broadcast_script": "隔壁織音人音樂科技速報！喜歡大型合成器的音色，卻苦於空間不夠嗎？SinTH 正在準備桌上型版本，把六十複音的硬體合成器引擎縮進精簡機身，音色預設與完整機型相容，還有八個可指派的演奏控制器，現場調整更方便！想看完整技術分析，記得往下滑看看喔！",
+      "keywords": [
+        "SinTH2",
+        "桌上型合成器",
+        "六十複音",
+        "硬體合成器",
+        "音色預設"
+      ],
+      "analyzed_by": "Antigravity",
+      "fetched_at": "2026-12-12T13:05:08.098173+00:00",
+      "video_url": "./media/20261220_2ed3674d3552.mp4",
+      "audio_url": null,
+      "video_duration": 26.4,
+      "tts_engine": "GPT-SoVITS-v2ProPlus"
+    },
+    {
+      "id": "7766b77a9b31",
+      "title": "FKFX Audio OPUS 55 Introduces Chorophonic Synthesis",
+      "url": "https://www.synthtopia.com/content/2026/12/10/fkfx-audio-opus-55-introduces-chorophonic-synthesis/",
+      "source": "Synthtopia",
+      "published_at": "2026-12-11T00:04:51+00:00",
+      "publish_at": "2026-12-20T06:30:00+08:00",
+      "title_zh": "FKFX Audio OPUS：獨立 Chorophonic 聲部處理與規則式音色產生器",
+      "category": "插件工具",
+      "summary": "FKFX Audio 發表合成器外掛 OPUS，結合每個聲部獨立的 Chorophonic 處理、豐富的振盪器變形，以及規則式音色產生器，並提供可產生與分享音色的免費模式。",
+      "highlights": [
+        "每個聲部獨立的 Chorophonic 合成處理，音色更立體",
+        "大量的振盪器變形選項，可塑造多變波形",
+        "規則式音色產生器與免費模式，方便生成並分享聲音"
+      ],
+      "tech_analysis": "傳統合唱效果多半作用在整體輸出上，而獨立聲部處理則讓每個音符都有各自的合唱與偏移，讓和弦更寬、更有生命感。再搭配規則式的音色產生器，由使用者設定規則後自動生成大量音色，可以節省從零開始調參數的時間，也提供許多意想不到的靈感。",
+      "broadcast_script": "隔壁織音人音樂科技速報！音色設計想要更多靈感嗎？FKFX Audio 推出合成器外掛 OPUS，每個聲部都有獨立的 Chorophonic 處理，還有規則式音色產生器，可以自動生成並分享聲音，免費模式也能玩，快速找到新鮮的音色！想看完整技術分析，記得往下滑看看喔！",
+      "keywords": [
+        "FKFX Audio",
+        "OPUS",
+        "Chorophonic",
+        "合成器外掛",
+        "音色產生器"
+      ],
+      "analyzed_by": "Antigravity",
+      "fetched_at": "2026-12-12T13:06:20.488857+00:00",
+      "video_url": "./media/20261220_7766b77a9b31.mp4",
+      "audio_url": null,
+      "video_duration": 26.5,
+      "tts_engine": "GPT-SoVITS-v2ProPlus"
+    },
+    {
+      "id": "23bcb7e20fc6",
+      "title": "Free JP8k Browser Synth Takes Inspiration From Roland JP-8000",
+      "url": "https://www.synthtopia.com/content/2026/12/11/free-jp8k-browser-synth-takes-inspiration-from-roland-jp-8000/",
+      "source": "Synthtopia",
+      "published_at": "2026-12-11T16:50:19+00:00",
+      "publish_at": "2026-12-19T06:30:00+08:00",
+      "title_zh": "免費瀏覽器合成器 JP8k：致敬 Roland JP-8000 的多點觸控介面",
+      "category": "插件工具",
+      "summary": "Retrosynth 推出免費的瀏覽器版合成器 JP8k，靈感來自 Roland JP-8000，可安裝成網頁 App，也能下載成 HTML 檔案離線使用，介面專為多點觸控螢幕設計。",
+      "highlights": [
+        "完全免費，開啟瀏覽器就能彈奏",
+        "可安裝成網頁 App，也能存成 HTML 檔案離線使用",
+        "介面針對多點觸控設計，在平板上操作特別順手"
+      ],
+      "tech_analysis": "JP-8000 以多鋸齒波疊加的 Supersaw 音色聞名，是九零年代電子舞曲與 Trance 的代表聲音。把這類合成器做成瀏覽器應用，等於把 Web Audio 的即時合成能力用在入門教學與免安裝試聽，讓初學者不用安裝外掛就能認識經典音色的結構。",
+      "broadcast_script": "隔壁織音人音樂科技速報！想免費體驗經典合成器的聲音嗎？Retrosynth 推出瀏覽器合成器 JP8k，靈感來自 Roland JP-8000，不但能安裝成網頁 App，還能存成 HTML 檔案離線使用，介面也針對多點觸控螢幕設計，在平板上玩特別順手！想看完整技術分析，記得往下滑看看喔！",
+      "keywords": [
+        "Retrosynth",
+        "JP8k",
+        "Roland JP-8000",
+        "網頁合成器",
+        "免費"
+      ],
+      "analyzed_by": "Antigravity",
+      "fetched_at": "2026-12-12T13:02:40.865153+00:00",
+      "video_url": "./media/20261219_23bcb7e20fc6.mp4",
+      "audio_url": null,
+      "video_duration": 30.0,
+      "tts_engine": "GPT-SoVITS-v2ProPlus"
+    },
+    {
+      "id": "1076004294bf",
+      "title": "DAWJunkie releases DSS-130SE, a FREE Yamaha PSS-130-inspired synth plugin",
+      "url": "https://bedroomproducersblog.com/2026/12/10/dawjunkie-dss-130se-2/",
+      "source": "Bedroom Producers Blog",
+      "published_at": "2026-12-10T16:11:10+00:00",
+      "publish_at": "2026-12-19T06:30:00+08:00",
+      "title_zh": "DAWJunkie DSS-130SE：免費致敬 Yamaha PSS-130 的復古合成器",
+      "category": "插件工具",
+      "summary": "DAWJunkie 釋出免費合成器外掛 DSS-130SE，以 Yamaha PSS-130 為靈感，延續該開發者一貫的復古風格，主打下載後就能直接使用的輕鬆體驗。",
+      "highlights": [
+        "免費合成器外掛，靈感來自 Yamaha PSS-130",
+        "延續 DAWJunkie 復古、簡單好上手的設計風格",
+        "適合快速做出八零年代風格的低保真與 Chiptune 音色"
+      ],
+      "tech_analysis": "Yamaha PSS 系列是八零年代的平價小鍵盤，用 FM 技術做出清脆又帶點顆粒的音色，因為體積小又便宜，後來成為許多獨立音樂人喜愛的復古音源。把這種小機器的特色做成免費外掛，讓人不必收藏老機器，也能在 DAW 裡取得類似的懷舊質感。",
+      "broadcast_script": "隔壁織音人音樂科技速報！又有復古免費外掛可以收囉！DAWJunkie 推出 DSS 合成器外掛，致敬 Yamaha PSS 一三零，延續他們一貫簡單好上手的復古風格，免費下載就能馬上做出帶有八零年代氣味的清脆音色！想看完整技術分析，記得往下滑看看喔！",
+      "keywords": [
+        "DAWJunkie",
+        "DSS-130SE",
+        "Yamaha PSS-130",
+        "免費外掛",
+        "復古合成器"
+      ],
+      "analyzed_by": "Antigravity",
+      "fetched_at": "2026-12-12T13:03:54.109493+00:00",
+      "video_url": "./media/20261219_1076004294bf.mp4",
+      "audio_url": null,
+      "video_duration": 25.8,
+      "tts_engine": "GPT-SoVITS-v2ProPlus"
+    },
+    {
+      "id": "9a85f2bcacd3",
+      "title": "The most affordable option for adventures in ambient guitar? Meet the Klowra Posthaze Infinite Ensemble",
+      "url": "https://www.musicradar.com/guitars/klowra-posthaze-infinite-ensemble",
+      "source": "MusicRadar Tech",
+      "published_at": "2026-12-11T17:34:33+00:00",
+      "publish_at": "2026-12-18T06:30:00+08:00",
+      "title_zh": "Klowra Posthaze Infinite Ensemble：169 美元的環境吉他殘響踏板",
+      "category": "產品發表",
+      "summary": "Klowra 發表環境音樂風格的立體聲殘響踏板 Posthaze Infinite Ensemble，結合複音弦樂合成與延遲效果，售價約 169 美元，被認為是想入門環境吉他音色的平價選擇。",
+      "highlights": [
+        "立體聲殘響加複音弦樂合成，一台踏板就能做出鋪底氛圍",
+        "整合延遲效果，適合疊出層次豐富的環境吉他",
+        "售價約 169 美元，比同類踏板門檻更低"
+      ],
+      "tech_analysis": "環境吉他的關鍵在於長尾殘響與持續的和聲鋪底。複音弦樂合成會依照彈奏的和弦產生延續的弦樂層，再交給殘響與延遲塑造空間感，所以彈奏幾個和弦就能得到類似電影配樂的氛圍。這類效果器通常重視音色的可玩性，而不是單純的空間模擬。",
+      "broadcast_script": "隔壁織音人音樂科技速報！想玩環境吉他又怕預算太高嗎？Klowra 推出立體聲殘響踏板 Posthaze Infinite Ensemble，結合複音弦樂合成跟延遲效果，價格大約一百六十九美元，彈幾個和弦就能鋪出夢幻的氛圍音牆！想看完整技術分析，記得往下滑看看喔！",
+      "keywords": [
+        "Klowra",
+        "Posthaze Infinite Ensemble",
+        "環境吉他",
+        "殘響踏板",
+        "效果器"
+      ],
+      "analyzed_by": "Antigravity",
+      "fetched_at": "2026-12-12T13:00:15.139736+00:00",
+      "video_url": "./media/20261218_9a85f2bcacd3.mp4",
+      "audio_url": null,
+      "video_duration": 24.4,
+      "tts_engine": "GPT-SoVITS-v2ProPlus"
+    },
+    {
+      "id": "f989ce0794cf",
+      "title": "New iPad Looper, DaCapo, Builds Live Arrangements With One Press Of Record",
+      "url": "https://www.synthtopia.com/content/2026/12/11/new-ipad-looper-dacapo-builds-live-arrangements-with-one-press-of-record/",
+      "source": "Synthtopia",
+      "published_at": "2026-12-11T13:45:38+00:00",
+      "publish_at": "2026-12-18T06:30:00+08:00",
+      "title_zh": "DaCapo Form Looper：iPad 一鍵錄音自動疊出完整曲式",
+      "category": "產品發表",
+      "summary": "作曲家 Amos Elkana 推出 iPad 循環錄音 App「DaCapo – Form Looper」，依照預先設定的歌曲段落，按一次錄音就能依序自動錄製最多十層，快速堆出現場編曲。",
+      "highlights": [
+        "依預設的曲式段落自動切換，按下錄音後依序錄製",
+        "最多可自動錄下十層聲音，適合單人現場表演",
+        "以 iPad 觸控操作，降低傳統 Looper 需要踩多次踏板的複雜度"
+      ],
+      "tech_analysis": "傳統循環錄音機要靠手動踩踏板決定何時開始、結束與疊層。DaCapo 先把曲式（例如主歌、副歌）當成結構，再讓錄音隨著段落自動前進，演奏者可以把注意力放在演奏本身。這種「先有結構、再錄聲音」的設計，更接近寫歌的思考方式。",
+      "broadcast_script": "隔壁織音人音樂科技速報！一個人也能現場疊出完整編曲！作曲家 Amos Elkana 推出 iPad 循環錄音 App DaCapo，先設定好歌曲段落，按一下錄音就能依序自動錄製最多十層，單人演出也能輕鬆堆出豐富的曲式！想看完整技術分析，記得往下滑看看喔！",
+      "keywords": [
+        "DaCapo",
+        "Form Looper",
+        "iPad",
+        "循環錄音",
+        "現場演出"
+      ],
+      "analyzed_by": "Antigravity",
+      "fetched_at": "2026-12-12T13:01:23.476534+00:00",
+      "video_url": "./media/20261218_f989ce0794cf.mp4",
+      "audio_url": null,
+      "video_duration": 24.1,
+      "tts_engine": "GPT-SoVITS-v2ProPlus"
+    },
+    {
+      "id": "9479c4a9324f",
+      "title": "Future Retro Introduces SWYNX 2 Sync Hub With Four MIDI/DIN Outputs",
+      "url": "https://www.synthtopia.com/content/2026/12/11/future-retro-introduces-swynx-2-sync-hub-with-four-midi-din-outputs/",
+      "source": "Synthtopia",
+      "published_at": "2026-12-11T23:55:59+00:00",
+      "publish_at": "2026-12-17T06:30:00+08:00",
+      "title_zh": "Future Retro SWYNX 2 同步中樞：四組 MIDI/DIN 輸出加 Ableton Link",
+      "category": "硬體合成器",
+      "summary": "Future Retro 推出第二代同步中樞 SWYNX 2，提供四組 MIDI/DIN 輸出、MIDI 轉 CV 轉換、USB-C 連線，並支援 Ableton Link，讓老鼓機、模組與電腦軟體能在同一個節拍下對齊。",
+      "highlights": [
+        "四組 MIDI/DIN 輸出，一次同步多台硬體樂器",
+        "內建 MIDI 轉 CV 轉換，可連接類比模組與老機器",
+        "USB-C 連線並支援 Ableton Link，與電腦、手機 App 無線對拍"
+      ],
+      "tech_analysis": "硬體現場演出最常見的問題是各機器時鐘不同步。同步中樞把單一時脈分送給多組輸出，並把 MIDI 訊號轉成類比 CV，讓新舊設備共用同一個節拍。加入 Ableton Link 後，連網路上的 App 與其他樂手也能共用速度與小節位置，減少手動對拍的麻煩。",
+      "broadcast_script": "隔壁織音人音樂科技速報！硬體樂器一多就容易對不齊拍子嗎？Future Retro 推出第二代同步中樞 SWYNX，提供四組 MIDI 與 DIN 輸出、MIDI 轉 CV 轉換、USB-C 連線，還支援 Ableton Link，讓老鼓機、模組跟電腦軟體都能在同一個節拍下演出！想看完整技術分析，記得往下滑看看喔！",
+      "keywords": [
+        "Future Retro",
+        "SWYNX 2",
+        "MIDI 同步",
+        "Ableton Link",
+        "硬體合成器"
+      ],
+      "analyzed_by": "Antigravity",
+      "fetched_at": "2026-12-12T12:57:54.713723+00:00",
+      "video_url": "./media/20261217_9479c4a9324f.mp4",
+      "audio_url": null,
+      "video_duration": 29.5,
+      "tts_engine": "GPT-SoVITS-v2ProPlus"
+    },
+    {
+      "id": "9a9835d3ba39",
+      "title": "Mikey Audio FlipCraft 2 Adds Direct Sampling And Portable Kits",
+      "url": "https://www.synthtopia.com/content/2026/12/10/mikey-audio-flipcraft-2-direct-sampling-portable-kits/",
+      "source": "Synthtopia",
+      "published_at": "2026-12-11T00:58:04+00:00",
+      "publish_at": "2026-12-17T06:30:00+08:00",
+      "title_zh": "Mikey Audio FlipCraft 2：直接錄音、四軌分離與可攜式音色包",
+      "category": "插件工具",
+      "summary": "取樣切片工具 FlipCraft 2 新增直接錄音、四軌人聲與樂器分離，以及全新的變調引擎，並提供可攜式音色包，能完整保留音檔、切片與 MIDI 對應設定。",
+      "highlights": [
+        "新增直接錄音功能，不必先匯出音檔再匯入",
+        "內建四軌分離（stem separation），可拆出人聲、鼓、貝斯與其他",
+        "可攜式音色包保留音檔、切片位置與 MIDI 指派，換電腦也能直接開啟"
+      ],
+      "tech_analysis": "取樣切片的流程通常是找素材、分軌、切片、指派 MIDI 音符。FlipCraft 2 把錄音與分軌整合進同一個工具，縮短來回匯入匯出的步驟。可攜式音色包把音檔與切片資訊打包在一起，對經常在不同專案或不同電腦之間移動素材的製作人特別實用。",
+      "broadcast_script": "隔壁織音人音樂科技速報！做取樣切片最怕流程太繁瑣！Mikey Audio 推出第二代 FlipCraft，新增直接錄音、四軌分離跟全新的變調引擎，還有可攜式音色包，把音檔、切片跟 MIDI 設定一起打包，換電腦也能馬上接著做！想看完整技術分析，記得往下滑看看喔！",
+      "keywords": [
+        "Mikey Audio",
+        "FlipCraft 2",
+        "取樣切片",
+        "聲部分離",
+        "音色包"
+      ],
+      "analyzed_by": "Antigravity",
+      "fetched_at": "2026-12-12T12:59:08.793117+00:00",
+      "video_url": "./media/20261217_9a9835d3ba39.mp4",
+      "audio_url": null,
+      "video_duration": 25.7,
+      "tts_engine": "GPT-SoVITS-v2ProPlus"
+    },
     {
       "id": "fd80eb36ab39",
       "title": "Unsoniq Adds A New Editor, Librarian And Multitimbral Controller For The Ensoniq ESQ-1",
